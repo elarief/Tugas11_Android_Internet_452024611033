@@ -1,8 +1,8 @@
 # Tugas 11 — Android Development: Connect to the Internet
 
 ## 1. Identitas
-- **Nama**: Abinaya Azhar Probo Kusumo
-- **NIM**: 452024611054
+- **Nama**: Muhammad Nizam Musthofa Al Arif
+- **NIM**: 452024611033
 - **Kelas**: A1
 
 ## 2. Deskripsi Aplikasi
